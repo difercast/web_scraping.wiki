@@ -25,6 +25,7 @@ Los verificables de esta práctica se encuentran en el siguiente [repositorio](h
     data/
     src/
     README.md 
+    web_scraping.pdf
 
 Dentro del directorio `data/` se encuentran los archivos resultantes del ejercicio de web scraping realizado:
 * __casas.csv__ Que contiene el resultado del web scraping realizado sobre la página web descrita.
@@ -32,5 +33,5 @@ Dentro del directorio `data/` se encuentran los archivos resultantes del ejercic
 
 En el directorio `src/` se encuentra el archivo `scraper.py` que contiene el código en lenguaje python utilizado para realizar el scraping de la página seleccionada.
 
-Por último, en el archivo `README.md` se contestan las preguntas planteadas en el enunciado de la práctica.
+Por último, en el archivo `README.md` y `web_scraping.pdf` se contestan las preguntas planteadas en el enunciado de la práctica.
 
